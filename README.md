@@ -1,29 +1,73 @@
 # game_programming_patterns
 These are my notes from game programming patterns by Bob Nystrom
 
-# Commands
+# Command Design Pattern
 
 ## What Did I Learn?
-*Syntax
-You must declare a function before you call it.
 
-One programming paradigm for organizing game programmer code is to encapsulate commands as objects
-This allows for such things as command tracking to replay a clients game scenario by keeping a list
-  of the commands used and then rehashing them
+### Syntax
+
+* A function must be declared before it can be called.
+
+### Command Pattern
+
+One programming paradigm for organizing game programming code is to **encapsulate commands as objects**.
+
+The Command Pattern allows an action to be represented as an object rather than being directly tied to an input or actor. This makes it possible to track, store, and manipulate commands independently.
+
+One useful application is **command tracking**. For example, a game could maintain a list of commands executed by a player and later replay those commands to reproduce the player's actions.
 
 ## Why Does It Matter?
-The command pattern allows for generalization of the Actor, the action, and the input. It creates
-a general purpose handler for input which you can redefine how you like.
+
+The Command Pattern allows the **actor, action, and input** to be generalized and separated from one another.
+
+Instead of directly connecting an input to a specific action, a command can act as an intermediary:
+
+```text
+Player Input
+     ↓
+  Command
+     ↓
+   Action
+     ↓
+   Actor
+```
+
+This creates a general-purpose input handling system where the behavior of commands can be changed or extended without necessarily changing the input system itself.
+
+This separation can make game code more:
+
+* Flexible
+* Reusable
+* Maintainable
+* Easier to extend
 
 ## Where Would I Use This in a Game Engine?
-One example from the text is using this command structure to create an input handling system. This is
-likely how modern input handling systems are implemented. Another use case from the text shows how
-commands can be stored in memory to allow for the replaying of actions.
+
+One example from the text is using the Command Pattern to create an **input handling system**.
+
+This approach can allow different inputs to trigger different command objects, which then execute actions on game objects.
+
+Another use case is **storing commands in memory**. A game could record the commands executed during gameplay and later replay them.
+
+This could be useful for:
+
+* Replays
+* Undo systems
+* Recording gameplay
+* Automated testing
+* Debugging
+* Network synchronization
+* AI behavior playback
 
 ## What Questions Do I Still Have?
-If this is already implemented in modern input handling systems like Unity, Godot, and Unreal, what's
-the need to rebuild it from scratch? Are there functionalities that I am unaware of that this allows?
-How does the handling of input work? Is there a way to create a basic C++ script that takes input from the player's controller and passes output to the game I'm creating?
+
+* If the Command Pattern is already implemented in modern game engines such as Unity, Godot, and Unreal Engine, what is the benefit of rebuilding an input system from scratch?
+* Are there additional functionalities or use cases that I am not yet aware of?
+* How does input handling actually work at a lower level?
+* How does a game engine receive input from a player's keyboard, mouse, or controller?
+* Is there a way to create a basic C++ program that reads input from a controller and passes that input into a game?
+* How do modern game engines translate raw hardware input into game actions?
 
 # Flyweight Design Pattern
 
