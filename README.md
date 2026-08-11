@@ -163,3 +163,34 @@ This allows each object to maintain its unique state while sharing expensive res
 * How does a game engine actually manage and store shared resources such as meshes and textures?
 * How does the Flyweight pattern interact with resource managers or asset systems in a real game engine?
 
+# Observer Design Pattern
+
+## What Did I Learn?
+
+An **observer** is a decoupled object that keeps track of specific actions by receiving notifications from other areas of the code, such as the physics system.
+
+There are several ways to implement the Observer Pattern in code, with different approaches addressing concerns such as dynamic memory allocation and multithreading.
+
+The Observer Pattern allows objects to subscribe to events and receive notifications when those events occur without needing to be tightly coupled to the system generating the event.
+
+## Why Does It Matter?
+
+An observer serves as a **bottom-up, one-way communicator**, allowing an object to react to events that happen elsewhere in the code.
+
+This helps reduce dependencies between systems and makes it easier to modify or extend individual systems without affecting the rest of the codebase.
+
+## Where Would I Use This in a Game Engine?
+
+Modern **achievement, audio, and UI systems** are examples of systems that can benefit from the Observer Pattern.
+
+For example, when an important event occurs in a game, such as completing an objective, the achievement, audio, and UI systems could each receive a notification and respond independently.
+
+This provides a way to decouple these systems from the events and reactions happening throughout the rest of the codebase, helping keep the infrastructure cleaner.
+
+## What Questions Do I Still Have?
+
+* What is the **Gang of Four**?
+* What is **data binding**?
+* How does the Observer Pattern differ from an **event system**?
+* How are observers typically managed in a large game engine?
+* What are the performance implications of having many observers listening for events?
