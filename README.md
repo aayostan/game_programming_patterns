@@ -194,3 +194,24 @@ This provides a way to decouple these systems from the events and reactions happ
 * How does the Observer Pattern differ from an **event system**?
 * How are observers typically managed in a large game engine?
 * What are the performance implications of having many observers listening for events?
+
+# Singleton Design Pattern
+
+## What Did I Learn?
+
+**Game Programming Patterns** recommends avoiding the use of singletons and instead focusing on other ways of instantiating global objects. One option the book suggests is to use already global classes like *Game* or create a *Service Locator*.
+
+## Why Does It Matter?
+
+*Singletons* come recommended by some and not so much by those working directly in the industry. When creating globally accessible resources it is best to consider strongly what benefit that has to the architecture of the code and seek workarounds which promote 
+[Aspect Oriented Programming](https://en.wikipedia.org/wiki/Aspect-oriented_programming)
+
+## Where Would I Use This in a Game Engine?
+
+In a game engine it is important to promote healthy programming practices and design choices that benefit everyone involved in a game development team. Singletons can cause issues in the games architecture and other engineers ability to test my code. Best to find workarounds for this.
+
+## What Questions Do I Still Have?
+
+* What is *Aspect Oriented Programming*?
+* What is a *Service Locator*?
+* How can I workaround *Singletons*?
