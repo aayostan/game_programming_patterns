@@ -239,4 +239,6 @@ Finite state machines are useful when defining user input and behavior for a cha
 ## Questions:
 1. When do I use a finite state machine?
 2. What are behavior trees and planning systems?
+3. What is a virtual method? What does the declaration virtual mean?
+4. How do you define an enumerator?
 
