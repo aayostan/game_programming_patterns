@@ -215,3 +215,28 @@ In a game engine it is important to promote healthy programming practices and de
 * What is *Aspect Oriented Programming*?
 * What is a *Service Locator*?
 * How can I workaround *Singletons*?
+
+
+
+
+
+
+
+# State Design Pattern
+
+## Lessons Learned
+* There are several ways to implement state in a finite state machine
+* One such way involves defining state as an enumerator and switching on that enumerator
+* Another way is to use object inheritance to encapsulate the state of an object internally
+* Finally, you can use a state stack to keep memory of the previous state and switch between them
+
+## Justification
+The state design pattern is useful for solving complex code that is very error prone. It has its limitations in what it can do, but for simple state switching finite state machines are the way to go.
+
+## Game Engine
+Finite state machines are useful when defining user input and behavior for a character controller.
+
+## Questions:
+1. When do I use a finite state machine?
+2. What are behavior trees and planning systems?
+
